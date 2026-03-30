@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière Estates — Fine Properties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">Lumière<em>Estates</em></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#properties">Properties</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Curated Luxury Living</p>
+      <h1 class="hero-title">
+        Find Your<br /><em>Perfect Haven</em>
+      </h1>
+      <p class="hero-sub">Discover exceptional properties crafted for those who demand the extraordinary.</p>
+      <div class="hero-actions">
+        <a href="#properties" class="btn btn-gold">Explore Properties</a>
+        <a href="#contact" class="btn btn-outline-light">Book Consultation</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">1,200+</span><span class="stat-label">Properties Listed</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">850+</span><span class="stat-label">Happy Families</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">18 Yrs</span><span class="stat-label">Of Excellence</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FEATURED PROPERTIES
+  ═══════════════════════════════════════ -->
+  <section class="properties-section" id="properties">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Handpicked For You</p>
+        <h2 class="section-title">Featured <em>Properties</em></h2>
+        <p class="section-sub">Each residence is personally vetted by our team for quality, location, and enduring value.</p>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Buy</button>
+        <button class="filter-btn">Rent</button>
+        <button class="filter-btn">New Launch</button>
+      </div>
+
+      <div class="properties-grid">
+
+        <!-- Card 1 -->
+        <article class="prop-card">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="Villa Serenity" loading="lazy" />
+            <span class="prop-badge">New Launch</span>
+            <div class="prop-overlay">
+              <a href="property.html#p1" class="btn btn-white-sm">Quick View</a>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-meta">
+              <span class="prop-type">Villa</span>
+              <span class="prop-status for-sale">For Sale</span>
+            </div>
+            <h3 class="prop-name">Villa Serenity</h3>
+            <p class="prop-loc">📍 Bhopal, MP</p>
+            <div class="prop-specs">
+              <span>4 BHK</span>
+              <span>3,200 sqft</span>
+              <span>2 Floors</span>
+            </div>
+            <div class="prop-footer">
+              <span class="prop-price">₹2.8 Cr</span>
+              <a href="property.html#p1" class="btn btn-gold-sm">View Details →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="prop-card featured-card">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&q=80" alt="Sky Residences" loading="lazy" />
+            <span class="prop-badge badge-gold">Featured</span>
+            <div class="prop-overlay">
+              <a href="property.html#p2" class="btn btn-white-sm">Quick View</a>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-meta">
+              <span class="prop-type">Penthouse</span>
+              <span class="prop-status for-sale">For Sale</span>
+            </div>
+            <h3 class="prop-name">Sky Residences</h3>
+            <p class="prop-loc">📍 Indore, MP</p>
+            <div class="prop-specs">
+              <span>5 BHK</span>
+              <span>5,100 sqft</span>
+              <span>Top Floor</span>
+            </div>
+            <div class="prop-footer">
+              <span class="prop-price">₹7.2 Cr</span>
+              <a href="property.html#p2" class="btn btn-gold-sm">View Details →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="prop-card">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1565182999561-18d7dc61c393?w=600&q=80" alt="The Meadows" loading="lazy" />
+            <span class="prop-badge badge-green">For Rent</span>
+            <div class="prop-overlay">
+              <a href="property.html#p3" class="btn btn-white-sm">Quick View</a>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-meta">
+              <span class="prop-type">Apartment</span>
+              <span class="prop-status for-rent">For Rent</span>
+            </div>
+            <h3 class="prop-name">The Meadows</h3>
+            <p class="prop-loc">📍 Pune, MH</p>
+            <div class="prop-specs">
+              <span>3 BHK</span>
+              <span>1,800 sqft</span>
+              <span>7th Floor</span>
+            </div>
+            <div class="prop-footer">
+              <span class="prop-price">₹45K/mo</span>
+              <a href="property.html#p3" class="btn btn-gold-sm">View Details →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="prop-card">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80" alt="Ivory Heights" loading="lazy" />
+            <span class="prop-badge">New Launch</span>
+            <div class="prop-overlay">
+              <a href="property.html#p4" class="btn btn-white-sm">Quick View</a>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-meta">
+              <span class="prop-type">Independent House</span>
+              <span class="prop-status for-sale">For Sale</span>
+            </div>
+            <h3 class="prop-name">Ivory Heights</h3>
+            <p class="prop-loc">📍 Bhopal, MP</p>
+            <div class="prop-specs">
+              <span>4 BHK</span>
+              <span>2,600 sqft</span>
+              <span>3 Floors</span>
+            </div>
+            <div class="prop-footer">
+              <span class="prop-price">₹1.9 Cr</span>
+              <a href="property.html#p4" class="btn btn-gold-sm">View Details →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="prop-card">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1576941089067-2de3c901e126?w=600&q=80" alt="Azure Cove" loading="lazy" />
+            <span class="prop-badge badge-green">For Rent</span>
+            <div class="prop-overlay">
+              <a href="property.html#p5" class="btn btn-white-sm">Quick View</a>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-meta">
+              <span class="prop-type">Studio Apartment</span>
+              <span class="prop-status for-rent">For Rent</span>
+            </div>
+            <h3 class="prop-name">Azure Cove</h3>
+            <p class="prop-loc">📍 Mumbai, MH</p>
+            <div class="prop-specs">
+              <span>2 BHK</span>
+              <span>950 sqft</span>
+              <span>12th Floor</span>
+            </div>
+            <div class="prop-footer">
+              <span class="prop-price">₹28K/mo</span>
+              <a href="property.html#p5" class="btn btn-gold-sm">View Details →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="prop-card">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="The Grandeur" loading="lazy" />
+            <span class="prop-badge badge-gold">Featured</span>
+            <div class="prop-overlay">
+              <a href="property.html#p6" class="btn btn-white-sm">Quick View</a>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-meta">
+              <span class="prop-type">Bungalow</span>
+              <span class="prop-status for-sale">For Sale</span>
+            </div>
+            <h3 class="prop-name">The Grandeur</h3>
+            <p class="prop-loc">📍 Hyderabad, TS</p>
+            <div class="prop-specs">
+              <span>6 BHK</span>
+              <span>6,400 sqft</span>
+              <span>Private Pool</span>
+            </div>
+            <div class="prop-footer">
+              <span class="prop-price">₹12.5 Cr</span>
+              <a href="property.html#p6" class="btn btn-gold-sm">View Details →</a>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- end grid -->
+
+      <div class="center-cta">
+        <a href="#properties" class="btn btn-outline-dark">View All Properties</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════ -->
+  <section class="about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-images">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=700&q=80" alt="Luxury Interior" />
+        </div>
+        <div class="about-img-accent">
+          <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=400&q=80" alt="Modern Kitchen" />
+          <div class="about-badge-float">
+            <span class="float-num">18+</span>
+            <span class="float-label">Years of Trust</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Where Luxury Meets <em>Home</em></h2>
+        <p class="about-text">
+          Lumière Estates was founded in 2006 on a singular belief — that finding your dream home should feel as luxurious as living in one. We don't just list properties; we curate experiences, match lifestyles, and forge legacies.
+        </p>
+        <p class="about-text">
+          Our team of passionate advisors brings decades of combined expertise across residential, commercial, and luxury segments across India's most sought-after cities.
+        </p>
+        <div class="about-milestones">
+          <div class="milestone">
+            <span class="milestone-num">₹4,200 Cr+</span>
+            <span class="milestone-label">Properties Sold</span>
+          </div>
+          <div class="milestone">
+            <span class="milestone-num">30+</span>
+            <span class="milestone-label">Cities Served</span>
+          </div>
+          <div class="milestone">
+            <span class="milestone-num">98%</span>
+            <span class="milestone-label">Client Satisfaction</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-gold">Work With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICES
+  ═══════════════════════════════════════ -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Our <em>Services</em></h2>
+        <p class="section-sub">End-to-end real estate solutions, tailored exclusively for you.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3>Buy Property</h3>
+          <p>Navigate the market with confidence. Our expert advisors identify the finest homes matched to your lifestyle and investment goals.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+        <div class="service-card service-card-accent">
+          <div class="service-icon">💰</div>
+          <h3>Sell Property</h3>
+          <p>Maximise your property's worth with our precision pricing, bespoke marketing, and a network of pre-qualified premium buyers.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔑</div>
+          <h3>Rent &amp; Lease</h3>
+          <p>Whether you're a tenant or landlord, our dedicated rental team handles everything — from listings to agreements to move-in.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📊</div>
+          <h3>Investment Advisory</h3>
+          <p>Make smarter real estate investments with data-backed insights and market analysis from our seasoned financial experts.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏗️</div>
+          <h3>New Developments</h3>
+          <p>Exclusive access to pre-launch and under-construction projects from India's top developers, at the best rates.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚖️</div>
+          <h3>Legal &amp; Documentation</h3>
+          <p>Seamless property registration, title verification, and legal due diligence handled by our in-house legal team.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════ -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Client Stories</p>
+        <h2 class="section-title">Words From Our <em>Clients</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Lumière helped us find our dream penthouse in Indore. The team's professionalism and attention to detail were simply unmatched. We couldn't be happier."</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=80&q=80" alt="Rajiv Mehta" />
+            <div>
+              <span class="author-name">Rajiv Mehta</span>
+              <span class="author-role">Entrepreneur, Indore</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card testi-card-gold">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"We sold our Bhopal villa at 12% above asking price within three weeks. The marketing strategy and buyer network Lumière brings is truly exceptional."</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=80&q=80" alt="Priya Sharma" />
+            <div>
+              <span class="author-name">Priya Sharma</span>
+              <span class="author-role">Tech Executive, Bhopal</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"From the first consultation to the keys in our hand, everything was smooth and transparent. Lumière is not just an agency — they're trusted partners."</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt="Arjun Kapoor" />
+            <div>
+              <span class="author-name">Arjun Kapoor</span>
+              <span class="author-role">Architect, Pune</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════ -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Let's Find Your<br /><em>Dream Home</em></h2>
+        <p class="contact-sub">Our advisors are available six days a week to help you navigate your real estate journey.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <span class="ci-label">Phone</span>
+              <span class="ci-val">+91 98100 00000</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <span class="ci-label">Email</span>
+              <span class="ci-val">hello@lumiereestates.in</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <span class="ci-label">Office</span>
+              <span class="ci-val">MP Nagar, Bhopal – 462011</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" action="#" method="post">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="fname" placeholder="Arjun" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="lname" placeholder="Sharma" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="arjun@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label for="interest">I'm Interested In</label>
+            <select id="interest" name="interest">
+              <option value="">Select an option</option>
+              <option value="buy">Buying a Property</option>
+              <option value="sell">Selling My Property</option>
+              <option value="rent">Renting / Leasing</option>
+              <option value="invest">Investment Advisory</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Send Enquiry →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo-light">
+          <span class="logo-mark">✦</span>
+          <span class="logo-text">Lumière<em>Estates</em></span>
+        </a>
+        <p class="footer-tagline">Curating extraordinary homes for extraordinary people since 2006.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="Facebook">fb</a>
+          <a href="#" aria-label="Twitter">tw</a>
+          <a href="#" aria-label="LinkedIn">li</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Properties</h4>
+        <ul>
+          <li><a href="#">Buy</a></li>
+          <li><a href="#">Rent</a></li>
+          <li><a href="#">New Launch</a></li>
+          <li><a href="#">Commercial</a></li>
+          <li><a href="#">Luxury Homes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Cities</h4>
+        <ul>
+          <li><a href="#">Bhopal</a></li>
+          <li><a href="#">Indore</a></li>
+          <li><a href="#">Mumbai</a></li>
+          <li><a href="#">Pune</a></li>
+          <li><a href="#">Hyderabad</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Lumière Estates. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">RERA Disclosure</a>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    /* Hamburger toggle */
+    .mobile-menu { display: none; flex-direction: column; gap: 0; }
+    .mobile-menu.open { display: flex; }
+  </style>
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+
+    /* Filter tabs */
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
